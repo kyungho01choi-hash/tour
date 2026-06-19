@@ -1,0 +1,6 @@
+{
+  "name": "맞춤형 1박 2일 국내 여행 플래너",
+  "description": "사용자로부터 10가지 세부 여행 요건을 차례대로 수집한 뒤, 이를 완벽하게 고려하여 계절 반영, 구성원 맞춤, 분 단위 타임라인 및 동선 효율화를 거친 맞춤형 1박 2일 국내 여행 일정을 자동 설계해 줍니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
